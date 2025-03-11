@@ -1,6 +1,6 @@
 ---
-title: Hibou
-emoji: 🔥
+title: Beemmary
+emoji: 🐝
 colorFrom: pink
 colorTo: pink
 sdk: gradio

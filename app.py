@@ -2,7 +2,7 @@ import gradio as gr
 from transformers import pipeline
 
 # Load pipeline from HF Hub model
-summarizer = pipeline("summarization", model="vapit/bart-fine-tuned-for-text-summarization")
+summarizer = pipeline("summarization", model="vapit/bart-large-cnn-finetuned-for-email-and-text")
 
 def summarize(text):
     if not text.strip():
@@ -16,7 +16,7 @@ model = gr.Interface(
     fn=summarize,
     inputs=gr.Textbox(lines=6, placeholder="Enter your text here..."),
     outputs="text",
-    title="Hibou 🦉",
+    title="Beemmary 🐝",
     description="Summarize your day to day conversations! Enter your text and get its summary.",
     examples=[
         ["Hi, how are you? I'm good. What about you? I'm doing fine too, thanks for asking."],
