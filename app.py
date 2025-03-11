@@ -18,10 +18,10 @@ def summarize(text):
 # Gradio interface
 model = gr.Interface(
     fn=summarize,
-    inputs=gr.Textbox(lines=6, placeholder="Enter your text here..."),
+    inputs=gr.Textbox(lines=6, placeholder="Enter your text here...",  label="Tip: The longer and clearer your input will be, the better summary you’ll get!"),
     outputs=gr.Textbox(label="Summary", lines=6),
     title="Beemmary 🐝",
-    description="Summarize your day to day conversations! Enter your text and get its summary.",
+    description="Summarize your day-to-day conversations, emails, or customer support chats! \n\nTip: Try to input detailed conversations or emails for more accurate summaries.",
     examples=[
     [
         """Customer: Hi, I'm having trouble with my internet connection. It's been dropping all day.
