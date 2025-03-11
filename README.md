@@ -1,8 +1,8 @@
 ---
 title: Beemmary
 emoji: 🐝
-colorFrom: pink
-colorTo: pink
+colorFrom: yellow
+colorTo: orange
 sdk: gradio
 sdk_version: 5.20.1
 app_file: app.py
