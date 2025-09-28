@@ -32,7 +32,7 @@ Beemmary is an advanced text summarization model based on fine-tuned BART-large-
 
 ## 🚀 Live Demo
 
-Try the live application: [Beemmary on Hugging Face Spaces](https://huggingface.co/spaces/vapit/beemmary)
+Try the live application: [Beemmary on Hugging Face Spaces](https://huggingface.co/spaces/vapit/breemmary)
 
 ## 🛠️ Tech Stack
 
